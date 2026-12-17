@@ -160,13 +160,14 @@ As validações registradas durante o desenvolvimento foram realizadas em uma c�
 
 O histórico patrimonial não contempla posições encerradas; as projeções de receita não equivalem a receitas realizadas. O CRM usa regras heurísticas, não um modelo preditivo de churn, e os scores podem superar 100, sem representar probabilidades. A etapa de evasão usa a maior nota NPS disponível, não necessariamente a última; não há histórico completo de contatos. A métrica de Share of Wallet depende dos dados disponíveis por Open Finance. Critérios de risco, cobertura FGC, suitability e elegibilidade são simplificações do cenário fictício. No SQLite, `DATE` é uma declaração de tipo, não um tipo de armazenamento nativo.
 
+
 ## Como consultar ou reproduzir
 
-### Consulta ao projeto concluído
+### Sobre o snapshot oficial
 
-Abra o arquivo `wealthtech_db.sqlite` da raiz do projeto no DBeaver ou em outro cliente SQLite. O snapshot já contém as 14 tabelas e as 16 views oficiais utilizadas na construção do Power BI. Não é necessário executar o pipeline ou recriar as views para consultar os resultados. Os scripts de validação podem ser executados em modo somente leitura.
+O arquivo `wealthtech_db.sqlite` utilizado na construção do Power BI (com as 14 tabelas e as 16 views oficiais) é mantido apenas localmente e não é redistribuído neste repositório. Todas as consultas, definições de views e scripts de validação permanecem disponíveis aqui para estudo, revisão de código ou reprodução em ambiente próprio.
 
-A execução de referência do notebook Python possui 4.938 posições de Open Finance; o snapshot analítico utilizado no BI possui 4.905. A causa específica dessa diferença não foi identificada. Os indicadores deste README correspondem à base analítica e aos resultados documentados dessa versão. Contagens coincidentes não garantem igualdade de conteúdo.
+A execução de referência do notebook Python possui 4.938 posições de Open Finance; o snapshot analítico exibido no BI possui 4.905. A causa específica dessa diferença não foi identificada. Os indicadores deste README correspondem à base analítica e aos resultados documentados dessa versão. Contagens coincidentes não garantem igualdade de conteúdo.
 
 ### Reprodução em uma nova base (opcional)
 
@@ -179,9 +180,10 @@ A execução de referência do notebook Python possui 4.938 posições de Open F
    - `vw_share_of_wallet`;
    - `vw_stg_crm_relacionamento`, `vw_stg_crm_compliance`, `vw_stg_crm_research_rebalanceamento`, `vw_stg_crm_oportunidades_custodia` e `vw_stg_crm_risco_evasao`;
    - `vw_crm_score_global` e `vw_crm_detalhamento_gatilhos`.
-5. Execute `02_validacao_views.sql`, confira os resultados e, somente se desejar usar a nova base, configure a conexão ODBC e atualize uma cópia do Power BI. Algumas consultas são computacionalmente mais pesadas.
+5. Execute `02_validacao_views.sql`, confira os resultados e, caso deseje conectar uma nova base a um relatório próprio, configure a conexão ODBC no Power BI Desktop. Algumas consultas são computacionalmente mais pesadas.
 
-A reprodução é opcional e pode gerar indicadores diferentes. Preserve o snapshot e o PBIX oficiais. Para medidas DAX, visuais e interpretação dos resultados, consulte o [README Power BI](../powerbi/README_PowerBI.md) e a [documentação técnica do Power BI](../powerbi/01_documentacao_powerbi.md).
+A reprodução é opcional e pode gerar indicadores diferentes. Para medidas DAX, visuais e interpretação dos resultados oficiais, consulte o [README Power BI](../powerbi/README_PowerBI.md) e a [documentação técnica do Power BI](../powerbi/01_documentacao_powerbi.md).
+
 
 ## Uso de inteligência artificial
 

@@ -28,6 +28,9 @@ As receitas apresentadas na DRE representam o desempenho financeiro dos exercíc
 
 A página Início apresenta o projeto e dá acesso ao Executivo. O menu superior permite navegar entre oito páginas analíticas, da visão institucional ao atendimento individual.
 
+
+**[Acessar Dashboard Interativo no Power BI (Online)](https://app.powerbi.com/view?r=eyJrIjoiMzViMTY3N2EtMmM5MC00ZGUyLWE1NWYtZDI5Zjk2Nzc2NDg1IiwidCI6IjNiNGM5MjkyLTUzOTUtNGM3Yi04ZGZhLWM2NTcxY2NiM2QwNyJ9)**
+
 ![Página inicial do WealthTech](../images/00_inicio.png)
 
 | Página | Nível de análise |

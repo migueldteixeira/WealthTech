@@ -6,6 +6,8 @@ Transformar dados patrimoniais, financeiros, comerciais e de relacionamento em i
 
 O relatório permite acompanhar a eficiência da operação, identificar oportunidades de crescimento, priorizar ações de retenção e simular alternativas de remuneração sobre o patrimônio custodiado.
 
+**[Acessar Dashboard Interativo no Power BI (Online)](https://app.powerbi.com/view?r=eyJrIjoiMzViMTY3N2EtMmM5MC00ZGUyLWE1NWYtZDI5Zjk2Nzc2NDg1IiwidCI6IjNiNGM5MjkyLTUzOTUtNGM3Yi04ZGZhLWM2NTcxY2NiM2QwNyJ9)**
+
 ![Página inicial do WealthTech](../images/00_inicio.png)
 
 ## Modelo analítico
@@ -111,12 +113,14 @@ Os valores são simulados. O AUM comercial histórico, a custódia e o NNM possu
 
 ## Arquivos e documentação
 
-- [Relatório Power BI (.pbix)](wealthtech.pbix) — arquivo para exploração no Power BI Desktop.
+- [Relatório Power BI (público)](https://app.powerbi.com/view?r=eyJrIjoiMzViMTY3N2EtMmM5MC00ZGUyLWE1NWYtZDI5Zjk2Nzc2NDg1IiwidCI6IjNiNGM5MjkyLTUzOTUtNGM3Yi04ZGZhLWM2NTcxY2NiM2QwNyJ9)
 - [Documentação técnica completa](01_documentacao_powerbi.md) — imagens de todas as páginas, modelo semântico, fontes, medidas DAX, regras de negócio, análises e limitações.
 - [Camada SQL](../sql/README_SQL.md) — arquitetura das views e metodologia analítica.
 - [Matriz de gatilhos e scores do CRM](../sql/01_matriz_gatilhos_crm.md) — critérios, pesos, bônus e alertas críticos.
 - [Pipeline Python](../python/README_Python.md) — geração, integração e auditoria dos dados.
 
-Para explorar as páginas, utilize o PBIX preservado. Caso seja necessário atualizar as consultas, configure a conexão ODBC com o [SQLite oficial](../wealthtech_db.sqlite), evitando substituir a base por uma nova simulação. As imagens e a documentação técnica permitem conhecer o relatório sem instalar o Power BI.
+Para explorar todas as páginas de forma interativa, acesse o **[Relatório Power BI (público)](https://app.powerbi.com/view?r=eyJrIjoiMzViMTY3N2EtMmM5MC00ZGUyLWE1NWYtZDI5Zjk2Nzc2NDg1IiwidCI6IjNiNGM5MjkyLTUzOTUtNGM3Yi04ZGZhLWM2NTcxY2NiM2QwNyJ9)** — não exige login nem instalação. As imagens e a documentação técnica também permitem conhecer a estrutura, as medidas DAX e os resultados sem sair do GitHub.
+
+Por boas práticas e para não redistribuir bases históricas de cotações, o arquivo `.pbix` e o banco SQLite são mantidos apenas localmente para atualização e preservação do snapshot oficial.
 
 Projeto desenvolvido com auxílio de IA, combinando experiência no mercado financeiro, definição de regras de negócio, estudo das metodologias e validação dos resultados.

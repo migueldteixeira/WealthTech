@@ -6,6 +6,8 @@ O WealthTech é um projeto autoral de portfólio que simula a operação de uma 
 
 Minha experiência como assessor de investimentos orientou a definição dos problemas, indicadores e regras de negócio. O projeto consolida os conhecimentos adquiridos no curso de Data Analytics do Google e os aplica a desafios do mercado financeiro, combinando Python, SQL e Power BI em uma solução analítica de ponta a ponta.
 
+**[Acessar Dashboard Interativo no Power BI (Online)](https://app.powerbi.com/view?r=eyJrIjoiMzViMTY3N2EtMmM5MC00ZGUyLWE1NWYtZDI5Zjk2Nzc2NDg1IiwidCI6IjNiNGM5MjkyLTUzOTUtNGM3Yi04ZGZhLWM2NTcxY2NiM2QwNyJ9)**
+
 ![Página inicial do WealthTech](images/00_inicio.png)
 
 ## O que o projeto busca resolver
@@ -93,12 +95,15 @@ A análise identifica 1.262 clientes elegíveis à migração do modelo de remun
 
 ## Como explorar o projeto
 
-A documentação dos três pilares apresenta as metodologias, os códigos e as regras de negócio. Para conhecer todos os dashboards, consulte a [documentação técnica do Power BI](powerbi/01_documentacao_powerbi.md) ou abra o [relatório PBIX](powerbi/wealthtech.pbix) no Power BI Desktop. O [banco SQLite oficial](wealthtech_db.sqlite) já contém as views e permite explorar a camada analítica sem recriá-la.
+A documentação dos três pilares apresenta as metodologias, os códigos e as regras de negócio. Para navegar pelos dashboards ao vivo, acesse o **[Relatório Power BI (público)](https://app.powerbi.com/view?r=eyJrIjoiMzViMTY3N2EtMmM5MC00ZGUyLWE1NWYtZDI5Zjk2Nzc2NDg1IiwidCI6IjNiNGM5MjkyLTUzOTUtNGM3Yi04ZGZhLWM2NTcxY2NiM2QwNyJ9)** ou consulte a [documentação técnica do Power BI](powerbi/01_documentacao_powerbi.md).
 
-O banco distribuído é o snapshot usado no BI. Novas execuções do Python podem produzir variações; utilize um ambiente separado para gerar dados e siga as orientações de reprodução dos READMEs técnicos antes de atualizar qualquer relatório.
+Por boas práticas e para não redistribuir bases brutas de cotações, o banco SQLite oficial (`wealthtech_db.sqlite`) e o arquivo `.pbix` não ficam versionados neste repositório, sendo mantidos apenas localmente. Caso deseje reproduzir a camada de dados, execute o notebook Python em um ambiente isolado e siga as orientações dos READMEs técnicos — novas execuções podem produzir pequenas variações nos indicadores.
+
 
 ## Premissas e transparência
 
 Clientes, carteiras, receitas e demais dados operacionais são sintéticos, complementados por referências históricas de mercado. A custódia patrimonial e o AUM gerencial são construídos por metodologias distintas e não constituem uma reconciliação histórica com o NNM. Os resultados ilustram possibilidades de aplicação analítica, não o desempenho de uma instituição real.
+
+Este é um projeto educacional e demonstrativo independente, sem fins comerciais e sem vínculo, afiliação ou endosso das fontes de dados consultadas. As referências históricas de mercado utilizadas na simulação — renda variável e índices via `yfinance`, cotas de fundos via API da CVM e séries de CDI e IPCA via API do Banco Central (SGS) — foram obtidas exclusivamente para fins acadêmicos e processamento analítico; as bases brutas não são redistribuídas neste repositório.
 
 O desenvolvimento contou com apoio de IA generativa, inclusive na escrita e revisão de código, no estudo das metodologias e na documentação. Minha experiência no mercado financeiro orientou as regras de negócio, a interpretação dos resultados e sua validação iterativa.
