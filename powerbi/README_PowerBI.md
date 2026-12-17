@@ -8,7 +8,7 @@ O relatório permite acompanhar a eficiência da operação, identificar oportun
 
 **[Acessar Dashboard Interativo no Power BI (Online)](https://app.powerbi.com/view?r=eyJrIjoiMzViMTY3N2EtMmM5MC00ZGUyLWE1NWYtZDI5Zjk2Nzc2NDg1IiwidCI6IjNiNGM5MjkyLTUzOTUtNGM3Yi04ZGZhLWM2NTcxY2NiM2QwNyJ9)**
 
-![Página inicial do WealthTech](../images/00_inicio.png)
+[![Página inicial do WealthTech — clique para abrir o dashboard interativo](../images/00_inicio.png)](https://app.powerbi.com/view?r=eyJrIjoiMzViMTY3N2EtMmM5MC00ZGUyLWE1NWYtZDI5Zjk2Nzc2NDg1IiwidCI6IjNiNGM5MjkyLTUzOTUtNGM3Yi04ZGZhLWM2NTcxY2NiM2QwNyJ9)
 
 ## Modelo analítico
 
